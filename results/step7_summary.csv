@@ -1,0 +1,7 @@
+method,overall mean,overall std,steady mean,steady std,transition mean,transition std,labelled events
+source only,8.3,2.5,3.4,2.7,24.6,6.2,0
+first,7.1,1.1,2.1,0.8,24.2,5.9,50
+random,7.2,1.2,2.2,1.0,23.8,5.8,50
+active,6.3,0.9,1.4,0.5,22.6,5.3,50
+whole pool,6.3,1.0,1.3,0.5,23.2,5.7,290
+own data only,9.1,1.2,2.3,1.0,31.8,6.7,290

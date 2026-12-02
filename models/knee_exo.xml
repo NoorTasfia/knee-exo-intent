@@ -1,0 +1,18 @@
+<mujoco model="knee_exo_bench">
+  <option timestep="0.001" gravity="0 0 -9.81"/>
+  <worldbody>
+    <light pos="0 -2 2" dir="0 1 -1"/>
+    <geom type="plane" size="1 1 0.1" rgba=".9 .9 .9 1"/>
+    <body name="thigh" pos="0 0 1">
+      <geom type="capsule" fromto="0 0 0 0 0 -0.45" size="0.06" rgba=".7 .5 .4 1"/>
+      <body name="shank" pos="0 0 -0.45">
+        <joint name="knee" type="hinge" axis="0 1 0" range="-5 120" limited="true" damping="0.5" armature="0.01"/>
+        <geom type="capsule" fromto="0 0 0 0 0 -0.43" size="0.045" mass="3.5" rgba=".7 .5 .4 1"/>
+        <geom type="box" pos="0.05 0 -0.46" size="0.11 0.04 0.03" mass="1.0" rgba=".3 .3 .3 1"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="exo" joint="knee" gear="1" ctrllimited="true" ctrlrange="-60.0 60.0"/>
+  </actuator>
+</mujoco>

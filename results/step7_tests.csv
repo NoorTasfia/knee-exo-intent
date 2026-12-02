@@ -1,0 +1,7 @@
+comparison,metric,mean change [pp],subjects improved,p (Wilcoxon)
+source only -> active,overall,-2.0,10/10,0.002
+source only -> active,steady,-2.02,9/10,0.0039
+source only -> active,transition,-1.95,8/10,0.0098
+random -> active,overall,-0.92,10/10,0.002
+first -> active,overall,-0.86,10/10,0.002
+active -> whole pool,overall,0.06,3/10,0.4922

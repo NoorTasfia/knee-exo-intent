@@ -1,0 +1,12 @@
+transition,n,error %,most common wrong guess
+LW → RD,476,65.1,LW
+LW → Stand,365,60.5,LW
+Sit → Stand,36,44.4,LW
+RD → LW,472,33.5,RD
+SD → LW,478,25.9,SD
+LW → RA,473,25.2,LW
+SA → LW,471,24.8,SA
+Stand → LW,956,11.7,Stand
+RA → LW,483,11.4,RA
+LW → SA,480,4.6,RA
+LW → SD,479,1.5,LW

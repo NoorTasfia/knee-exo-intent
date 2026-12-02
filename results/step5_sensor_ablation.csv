@@ -1,0 +1,11 @@
+model,sensors,overall err %,steady err %,transition err %
+LDA,IMU only,22.1,16.6,40.7
+LDA,EMG only,30.5,23.8,52.9
+LDA,Gonio only,18.3,9.9,46.3
+LDA,IMU + Gonio,13.8,7.1,36.4
+LDA,All,14.8,8.1,37.5
+RF,IMU only,10.9,5.2,30.0
+RF,EMG only,23.0,17.6,41.1
+RF,Gonio only,10.5,6.2,25.4
+RF,IMU + Gonio,8.2,3.6,24.2
+RF,All,8.5,3.8,24.7

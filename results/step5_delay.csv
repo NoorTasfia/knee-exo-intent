@@ -1,0 +1,11 @@
+delay ms,sensors,overall err %,steady err %,transition err %
+0,All,8.5,3.8,24.7
+0,IMU + Gonio,8.2,3.6,24.2
+30,All,8.0,3.3,23.7
+30,IMU + Gonio,8.0,3.3,23.8
+60,All,7.9,3.2,23.9
+60,IMU + Gonio,7.8,3.3,23.3
+90,All,7.8,3.3,22.8
+90,IMU + Gonio,7.9,3.4,23.1
+120,All,8.0,3.7,22.3
+120,IMU + Gonio,7.9,3.7,22.0

@@ -1,0 +1,4 @@
+controller,RMSE [deg],max error [deg],mean |torque| [Nm],saturated [%]
+Oracle,0.54,4.09,8.17,0.0
+Predicted (RF),4.13,24.26,8.21,0.0
+Fixed LW,13.49,55.35,7.65,0.0
